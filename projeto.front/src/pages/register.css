@@ -1,0 +1,168 @@
+/* =====================================================
+   REGISTER — identidade vintage (mesma paleta do barbearia.css)
+   ===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Rye&family=Work+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #17130f;
+  --bg-alt: #221a14;
+  --oxblood: #7a2331;
+  --brass: #c19a49;
+  --brass-light: #d9bd7a;
+  --petrol: #2b2646;
+  --cream: #f3e9d6;
+  --cream-dim: #cfc2a8;
+
+  --font-display: 'Rye', serif;
+  --font-body: 'Work Sans', sans-serif;
+
+  --stripe: repeating-linear-gradient(
+    45deg,
+    var(--oxblood) 0 10px,
+    var(--cream) 10px 20px,
+    var(--petrol) 20px 30px
+  );
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 20% 0%, rgba(193, 154, 73, 0.06), transparent 45%),
+    radial-gradient(circle at 80% 100%, rgba(122, 35, 49, 0.08), transparent 50%);
+  font-family: var(--font-body);
+}
+
+.auth-card {
+  width: min(420px, 100%);
+  background: var(--bg-alt);
+  border: 1px solid rgba(193, 154, 73, 0.3);
+  border-top: 4px solid;
+  border-image: var(--stripe) 1;
+  border-radius: 10px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.auth-emblem {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid var(--brass);
+  background: var(--bg);
+  color: var(--brass-light);
+  font-size: 1.4rem;
+}
+
+.auth-card h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 2rem;
+  color: var(--brass-light);
+  margin: 0 0 0.4rem;
+}
+
+.auth-subtitle {
+  color: var(--cream-dim);
+  font-size: 0.9rem;
+  margin: 0 0 1.75rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  text-align: left;
+}
+
+.auth-field span {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brass-light);
+  margin-bottom: 0.4rem;
+}
+
+.auth-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: var(--bg);
+  border: 1.5px solid rgba(193, 154, 73, 0.35);
+  border-radius: 8px;
+  padding: 0.65rem 0.9rem;
+}
+
+.auth-input-wrap svg {
+  color: var(--brass);
+  font-size: 0.9rem;
+}
+
+.auth-input-wrap input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--cream);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+}
+
+.auth-input-wrap input::placeholder {
+  color: rgba(207, 194, 168, 0.5);
+}
+
+.auth-btn {
+  margin-top: 0.5rem;
+  background: var(--oxblood);
+  color: var(--cream);
+  border: 1.5px solid var(--brass);
+  border-radius: 999px;
+  padding: 0.8rem 1.2rem;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.auth-btn:hover {
+  background: var(--brass);
+  color: var(--bg);
+}
+
+.logarlink {
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--cream-dim);
+}
+
+.logarlink  {
+  color: var(--brass-light);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.logarlink hover {
+  text-decoration: underline;
+}
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 2rem 1.5rem;
+  }
+}
+

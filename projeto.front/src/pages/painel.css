@@ -1,0 +1,238 @@
+/* =====================================================
+   PAINEL — identidade vintage (mesma paleta do barbearia.css)
+   ===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Rye&family=Work+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #17130f;
+  --bg-alt: #221a14;
+  --oxblood: #7a2331;
+  --brass: #c19a49;
+  --brass-light: #d9bd7a;
+  --petrol: #2b2646;
+  --cream: #f3e9d6;
+  --cream-dim: #cfc2a8;
+  --verde: #4a7a4f;
+
+  --font-display: 'Rye', serif;
+  --font-body: 'Work Sans', sans-serif;
+
+  --stripe: repeating-linear-gradient(
+    45deg,
+    var(--oxblood) 0 10px,
+    var(--cream) 10px 20px,
+    var(--petrol) 20px 30px
+  );
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--cream);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  color: var(--brass-light);
+  margin: 0;
+}
+
+/* ===================== NAVBAR ===================== */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 2rem;
+  background: var(--bg-alt);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-top: 4px solid;
+  border-image: var(--stripe) 1;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--brass-light);
+}
+
+.navbar-brand svg {
+  color: var(--brass);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  color: var(--brass-light);
+  border: 1.5px solid var(--brass);
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar li:hover {
+  background: var(--brass);
+  color: var(--bg);
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--cream-dim);
+  font-size: 0.9rem;
+}
+
+.navbar-user svg {
+  color: var(--brass);
+}
+
+/* ===================== RESUMO ===================== */
+
+.painel-resumo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.resumo-card {
+  flex: 1 1 200px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: var(--bg-alt);
+  border: 1px solid rgba(193, 154, 73, 0.25);
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+}
+
+.resumo-card svg {
+  font-size: 1.6rem;
+  color: var(--brass);
+}
+
+.resumo-card strong {
+  display: block;
+  font-size: 1.6rem;
+  color: var(--cream);
+}
+
+.resumo-card span {
+  font-size: 0.85rem;
+  color: var(--cream-dim);
+}
+
+/* ===================== AGENDA ===================== */
+
+.painel-agenda {
+  padding: 0 2rem 3rem;
+}
+
+.painel-agenda h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1.25rem;
+}
+
+.agenda-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-alt);
+  border: 1px solid rgba(193, 154, 73, 0.25);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.agenda-tabela th,
+.agenda-tabela td {
+  text-align: left;
+  padding: 0.9rem 1.25rem;
+  font-size: 0.9rem;
+}
+
+.agenda-tabela thead {
+  background: rgba(193, 154, 73, 0.1);
+}
+
+.agenda-tabela th {
+  color: var(--brass-light);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.75rem;
+}
+
+.agenda-tabela tbody tr {
+  border-top: 1px solid rgba(193, 154, 73, 0.15);
+}
+
+.agenda-tabela td {
+  color: var(--cream-dim);
+}
+
+.status {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status-confirmado {
+  background: rgba(74, 122, 79, 0.2);
+  color: #8fd396;
+}
+
+.status-pendente {
+  background: rgba(193, 154, 73, 0.2);
+  color: var(--brass-light);
+}
+
+.status-cancelado {
+  background: rgba(122, 35, 49, 0.25);
+  color: #e6a5ac;
+}
+
+/* ===================== RESPONSIVO ===================== */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    padding: 0.9rem 1.25rem;
+  }
+
+  .painel-resumo,
+  .painel-agenda {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .agenda-tabela {
+    display: block;
+    overflow-x: auto;
+  }
+}

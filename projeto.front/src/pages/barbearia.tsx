@@ -41,12 +41,7 @@ function Barbearia() {
         </div>
             <div className='services'>
                 <h1>Serviços</h1>
-                <details>
-                        <summary>SERVIÇOS</summary>
-                        <p>corte</p>
-                        <p>barba</p>
-                        <p>sobrancelha</p>
-                </details>
+                
             </div>
         </>
     );
